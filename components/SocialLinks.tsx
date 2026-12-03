@@ -1,6 +1,7 @@
 "use client";
 
 import React, { memo } from "react";
+import Image from "next/image";
 import { SocialLinkItem } from "@/lib/profile";
 
 interface SocialLinksProps {
@@ -13,20 +14,15 @@ function SocialIcon({ icon }: { icon: SocialLinkItem["icon"] }) {
   switch (icon) {
     case "telegram":
       return (
-        <svg
-          viewBox="0 0 24 24"
-          width="16"
-          height="16"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+        <Image
+          src="/assets/telegram-logo.svg"
+          alt=""
+          width={16}
+          height={16}
+          unoptimized
           aria-hidden="true"
-        >
-          <path d="M21.5 2L2 9.5l7 3.5 3.5 7L21.5 2z" />
-          <path d="M9 13l5-4" />
-        </svg>
+          className="w-4 h-4 shrink-0"
+        />
       );
     case "instagram":
       return (
