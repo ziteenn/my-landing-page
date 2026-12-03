@@ -15,7 +15,7 @@ function SocialIcon({ icon }: { icon: SocialLinkItem["icon"] }) {
     case "telegram":
       return (
         <Image
-          src="/assets/telegram-logo.svg"
+          src="/assets/telegram-logo-white.svg"
           alt=""
           width={16}
           height={16}
