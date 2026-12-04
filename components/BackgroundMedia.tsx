@@ -42,8 +42,7 @@ export const BackgroundMedia = memo(function BackgroundMedia() {
 
   return (
     <div
-      style={{ width: "100vw", height: "100vh", position: "absolute", inset: 0 }}
-      className="fixed inset-0 z-0 overflow-hidden pointer-events-none select-none"
+      className="fixed inset-0 w-full h-full z-0 overflow-hidden pointer-events-none select-none"
       aria-hidden="true"
     >
       <Grainient

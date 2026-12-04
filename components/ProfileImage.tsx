@@ -30,7 +30,7 @@ export const ProfileImage = memo(function ProfileImage({
 
       {/* Outer refined border ring */}
       <div
-        className="relative w-28 h-28 min-w-[112px] min-h-[112px] sm:w-36 sm:h-36 md:w-44 md:h-44 rounded-full p-1.5 bg-[#1C1A17]/85 backdrop-blur-md border border-[#3E3B34]/80 transition-all duration-300 ease-out hover:scale-[1.025] hover:brightness-105 select-none"
+        className="relative w-[var(--profile-size)] h-[var(--profile-size)] rounded-full p-1.5 bg-[#1C1A17]/85 backdrop-blur-md border border-[#3E3B34]/80 transition-all duration-300 ease-out hover:scale-[1.025] hover:brightness-105 select-none"
         style={
           {
             boxShadow: `0 16px 40px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.06)`,
@@ -52,7 +52,7 @@ export const ProfileImage = memo(function ProfileImage({
               fill
               priority
               draggable={false}
-              sizes="(max-width: 640px) 120px, (max-width: 768px) 144px, 176px"
+              sizes="(max-width: 640px) 140px, (max-width: 1024px) 160px, 176px"
               className="object-cover pointer-events-none select-none"
               style={{ WebkitUserDrag: "none", userSelect: "none" } as React.CSSProperties}
               onDragStart={(e) => e.preventDefault()}
@@ -67,7 +67,7 @@ export const ProfileImage = memo(function ProfileImage({
 
         {/* Static Clean Green Online Status Dot */}
         <div
-          className="absolute bottom-2 right-2 sm:bottom-2.5 sm:right-2.5 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#141311] p-[2.5px] flex items-center justify-center shadow-md pointer-events-none"
+          className="absolute bottom-[5%] right-[5%] w-[clamp(1rem,0.35vw+0.9rem,1.25rem)] h-[clamp(1rem,0.35vw+0.9rem,1.25rem)] rounded-full bg-[#141311] p-[2.5px] flex items-center justify-center shadow-md pointer-events-none"
           title="Online"
         >
           <span className="w-full h-full rounded-full bg-[#22C55E]" />
