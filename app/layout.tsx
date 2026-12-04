@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import { BackgroundMedia } from "@/components/BackgroundMedia";
+import { TVGridOverlay } from "@/components/TVGridOverlay";
+import { Header } from "@/components/Header";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -14,7 +17,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   viewportFit: "cover",
-  themeColor: "#141311",
+  themeColor: "#0C0A08",
 };
 
 export const metadata: Metadata = {
@@ -57,7 +60,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${plusJakartaSans.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col bg-[#141311] text-[#F3EFE6] font-sans selection:bg-[#56685B] selection:text-white">
+      <body className="min-h-full flex flex-col bg-[#0C0A08] text-[#F3EFE6] font-sans selection:bg-[#56685B] selection:text-white">
+        <BackgroundMedia />
+        <TVGridOverlay />
+        <Header />
         {children}
       </body>
     </html>
